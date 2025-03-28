@@ -1,3 +1,5 @@
 혼자 공부하는 컴퓨터구조+운영체제 공부 기록
 
 [Chapter01 - 컴퓨터 구조 시작하기](https://ksuju.tistory.com/163)
+
+[Chapter02 - 0과 1로 숫자를 표현하는 방법](https://ksuju.tistory.com/164)
