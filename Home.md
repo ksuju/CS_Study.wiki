@@ -3,3 +3,5 @@
 [Chapter01 - 컴퓨터 구조 시작하기](https://ksuju.tistory.com/163)
 
 [Chapter02 - 0과 1로 숫자를 표현하는 방법](https://ksuju.tistory.com/164)
+
+[Chapter03 - 명령어](https://ksuju.tistory.com/165)
