@@ -5,3 +5,5 @@
 [Chapter02 - 0과 1로 숫자를 표현하는 방법](https://ksuju.tistory.com/164)
 
 [Chapter03 - 명령어](https://ksuju.tistory.com/165)
+
+[Chapter04 - CPU의 작동 원리](https://ksuju.tistory.com/166)
