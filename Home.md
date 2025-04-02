@@ -7,3 +7,5 @@
 [Chapter03 - 명령어](https://ksuju.tistory.com/165)
 
 [Chapter04 - CPU의 작동 원리](https://ksuju.tistory.com/166)
+
+[Chapter05 - CPU 성능 향상 기법](https://ksuju.tistory.com/167)
