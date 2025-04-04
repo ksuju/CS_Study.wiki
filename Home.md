@@ -11,3 +11,5 @@
 [Chapter05 - CPU 성능 향상 기법](https://ksuju.tistory.com/167)
 
 [Chapter06 - 메모리와 캐시 메모리](https://ksuju.tistory.com/168)
+
+[Chapter07 - 보조기억장치](https://ksuju.tistory.com/169)
