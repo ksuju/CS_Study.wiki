@@ -13,3 +13,5 @@
 [Chapter06 - 메모리와 캐시 메모리](https://ksuju.tistory.com/168)
 
 [Chapter07 - 보조기억장치](https://ksuju.tistory.com/169)
+
+[Chapter08 - 입출력장치](https://ksuju.tistory.com/170)
