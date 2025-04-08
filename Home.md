@@ -15,3 +15,5 @@
 [Chapter07 - 보조기억장치](https://ksuju.tistory.com/169)
 
 [Chapter08 - 입출력장치](https://ksuju.tistory.com/170)
+
+[Chapter09 - 운영체제 시작하기](https://ksuju.tistory.com/171)
