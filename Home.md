@@ -16,4 +16,6 @@
 
 [Chapter08 - 입출력장치](https://ksuju.tistory.com/170)
 
+[Chapter10 - 프로세스와 스레드](https://ksuju.tistory.com/172)
+
 [Chapter09 - 운영체제 시작하기](https://ksuju.tistory.com/171)
