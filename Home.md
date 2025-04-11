@@ -19,3 +19,5 @@
 [Chapter09 - 운영체제 시작하기](https://ksuju.tistory.com/171)
 
 [Chapter10 - 프로세스와 스레드](https://ksuju.tistory.com/172)
+
+[Chapter11 - CPU 스케줄링](https://ksuju.tistory.com/173)
