@@ -21,3 +21,5 @@
 [Chapter10 - 프로세스와 스레드](https://ksuju.tistory.com/172)
 
 [Chapter11 - CPU 스케줄링](https://ksuju.tistory.com/173)
+
+[Chapter12 - 프로세스 동기화](https://ksuju.tistory.com/174)
