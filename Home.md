@@ -23,3 +23,5 @@
 [Chapter11 - CPU 스케줄링](https://ksuju.tistory.com/173)
 
 [Chapter12 - 프로세스 동기화](https://ksuju.tistory.com/174)
+
+[Chapter13 - 교착 상태](https://ksuju.tistory.com/175)
